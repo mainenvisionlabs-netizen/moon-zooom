@@ -1,16 +1,16 @@
 # Moon Zooom — design blueprint
 
-The site is a night issue of a boutique magazine. The seal is the cover. The pages after it are the contents, three feature posters, one billboard, and a ticket to the door.
+A business site for a vintage shop, dressed like a night-time gig flyer. The seal is the cover. Under it: what the shop sells, where to follow and shop online, and how to walk in the door.
 
 ## Why this shape
 
-The artwork is already a finished poster: name, year, address, and the whole world of the shop. Putting another headline on top of it would waste it. The first screen gives the seal the entire frame. The issue line, “After dark on Pacific,” starts underneath, where a magazine puts its contents.
+The artwork is already a finished poster: name, year, address, and the whole world of the shop. Putting another headline on top of it would waste it. The first screen gives the seal the entire frame. The welcome line, “A home for the weirdos,” starts underneath.
 
-An editorial boutique fits the brief better than a shop grid. There is no honest catalog to photograph, and a cart would pretend the pieces live online. They live at 813 Pacific.
+Navigation uses plain words: Home, Shop, Our Story, Visit. The voice can be strange; the way around the site cannot.
 
-The references share a night mood and do not share a costume. Lost Boys is Santa Cruz after dark: leather, fog, red mouths, a ticket to something you should not be at. The Cure, the Smiths, and Bauhaus are in the black ground, the romantic serif, and the gig-flyer type. Dracula is the admission stub and the jewelry that looks borrowed and never returned. None of that is quoted, costumed, or illustrated on top of the seal. The seal already has the mouths.
+The references share a night mood and do not share a costume. Lost Boys is Santa Cruz after dark: leather, fog, red mouths, a ticket to something you should not be at. The Cure, the Smiths, and Bauhaus are in the black ground, the romantic serif, and the gig-flyer type. Dracula is the admission stub and the jewelry that looks borrowed and never returned. The seal already has the mouths.
 
-Santa Cruz stays in the margin: “Santa Cruz · est. 1996,” the bay’s weather in the copy, the avenue in the address. No surf, no boardwalk clip art.
+Santa Cruz stays in the margin: “Santa Cruz · since 1996,” the bay’s weather in the copy, the avenue in the address. No surf, no boardwalk clip art.
 
 ## Color
 
@@ -20,45 +20,51 @@ The seal is the palette. Everything else is an ink with one job, the way a risog
 | --- | --- | --- |
 | Black | `#050505` | The stage. Matches the seal’s ground so the hero has no box around it. |
 | Cyan | `#00A7B7` | The sky inside the seal. The clothing poster, and the secret page. |
-| Yellow | `#FDC20A` | The wordmark. Headlines’ second line, the nav rule, the billboard, buttons. |
-| Red | `#E31C10` | The mouths. Drop cap, ticket shadow, poster underlines, the admit-one stamp. |
+| Yellow | `#FDC20A` | The wordmark. Headlines’ second line, the nav rule, the billboard, buttons, the eBay card. |
+| Red | `#E31C10` | The mouths. Drop cap, ticket and poster shadows, the admit-one stamp, “are” in the story headline. |
 | Electric blue | `#3D6BFF` | The lede rule, and the cursor ring. |
-| Purple | `#7A3CFF` | Print misregistration only. A shadow, never a fill. |
-| Pink | `#FF4D8D` | The jewelry poster, and the other half of the billboard’s misprint. |
-| Lime | `#D8FF3C` | The collectibles poster, the est. sticker, focus, and the star you can find. |
+| Purple | `#7A3CFF` | The online section’s halftone ground, and print misregistration elsewhere. |
+| Pink | `#FF4D8D` | The jewelry poster, the Instagram card, the header follow button. |
+| Lime | `#D8FF3C` | The collectibles poster, the Depop card, the award sticker, focus, and the star you can find. |
 
-Sampled from the seal: the wordmark is closer to `#FDC20A` than a lemon yellow. Body text on black is `#F4EFE4`. Secondary text is `#D8D2C6`. Both clear the contrast bar. Poster type is near-black on cyan, pink, and lime. Red is never used for small text on black or on the paper ticket; it is a stamp, a shadow, or a drop cap.
+Body text on black is `#F4EFE4`. Secondary text is `#D8D2C6`. Poster and card type is near-black on cyan, pink, lime, and yellow. Red is never small text; it is a stamp, a shadow, a drop cap, or one large word.
 
 ## Type
 
-- **Tilt Warp** for headlines, the nav wordmark, buttons, and the big poster numbers. It is the psychedelic lettering: warped, groovy, still a grotesque, so a short line stays readable at poster size. Long sentences do not use it.
+- **Tilt Warp** for headlines, the wordmark, buttons, card verbs, and the big poster numbers. The psychedelic lettering: warped, groovy, still readable at poster size. Long sentences do not use it.
 - **Newsreader** for everything you actually read. Editorial, a little luxurious, italic when the shop is being wry.
-- **Special Elite** for the ticket, the kickers, the contents numbers, and the side mark. Printed ephemera. Lost Boys flyer, not a script font.
+- **Special Elite** for the ticket, kickers, handles, facts, and the side mark. Printed ephemera.
 
-Body text stays on a straight baseline. A wavy paragraph would be a costume and it would fail at small sizes. The groove is in the letterforms, the two-line headline (second line in yellow, printed slightly out of register in purple and cyan), and the seal itself.
+Body text stays on a straight baseline. The groove is in the letterforms, the two-line headline (second line in yellow, printed slightly out of register), and the seal itself.
 
-Shrikhand was the previous display face. It reads as a sweet shop. Tilt Warp is closer to a comic poster and to the seal’s heavy yellow letters.
+## Follow and shop online
+
+Instagram, Depop, and eBay are the shop’s reach beyond Pacific Avenue, so they get three placements:
+
+- **Header, every page.** A pink “Follow us” pill that goes straight to Instagram.
+- **“The racks don’t close at six.”** A purple halftone section with three oversized cards: pink Instagram, lime Depop, yellow eBay. Each card is a sticker slapped slightly crooked, with a hard black shadow. On hover it straightens and lifts; on press it sinks into its shadow like a real button. With reduced motion asked for, the cards sit flat and still. It appears on Home, Shop, and Visit.
+- **Footer, every page.** Three outlined chips.
+
+Instagram has no link or API that makes a visitor follow an account automatically, and doing it without their tap would be a violation of Instagram’s rules. The cards link to the profile; on a phone that opens the Instagram app on the profile, where Follow is one tap.
 
 ## The pages
 
-**The issue (home).** A black frame, one viewport tall on a wide screen. The seal is the background of that frame, square, uncropped, with no caption over the wordmark. On a wide screen the side margin carries “Santa Cruz · est. 1996” and a typewriter link down to the issue. The yellow star beside the Earth is a real link.
+**Home.** The seal fills the first frame. Then “A home for the weirdos,” the lede, a lime award sticker (voted Best Vintage Clothing in Good Times’ Best of Santa Cruz, 20+ times), and the facts: hours, address, phone. Then three full-bleed posters (cyan clothing, pink jewelry, lime collectibles and costume), the online section, a yellow billboard, and a paper ticket with a hard red shadow.
 
-Under that: a contents page on black, then three full-bleed posters (cyan clothing, pink jewelry, lime collectibles) with folio numbers big enough to feel like a magazine that does not quite fit the page. Then a yellow billboard, then a paper ticket with a hard red shadow. No soft shadows. This is print.
+**Shop.** “In the shop, and online.” The weirdos poster sits beside the intro. The online cards come right after, then the three departments in longer form.
 
-**Racks.** Same three posters, with the longer version of each department. No prices, no fake garments, no cart. The opening line says the collection is the room.
+**Our Story.** “We are the weirdos, mister.” The poster stays pinned beside the story on wide screens. The story is the owner’s own words: San Jose in 1992, Reed and Lucy, Pacific Avenue in 1996, Terri’s decade, the lockdown, the new ownership. A pull quote, a five-line timeline, and a link to visit.
 
-**Story.** One essay, a pull quote set like a song title, and a three-line setlist: 1996, the years between, now. The seal sits small, cropped to the circle.
+**Visit.** The ticket and the address, phone, email, and directions. The online cards sit underneath for people who can’t make it in.
 
-**Visit.** The ticket is half the page. The other half is the address, the phone, the email, directions, Instagram. Hours are noon to six, seven days, and the page says they slip.
-
-**The star.** `night.html`, `noindex`, linked only from the star in the seal and present in the tab order so it is not mouse-only. The page is the seal’s cyan sky. Finding it is the reward. There is no second puzzle.
+**The star.** `night.html`, `noindex`, linked only from the star in the seal and in the tab order. Finding it is the reward.
 
 **404.** A wrong aisle. The number is the poster.
 
 ## Motion
 
-One thing moves: the cursor. A yellow moon inside an electric-blue ring, on a fine pointer, and only when the visitor has not asked for reduced motion. It grows red on a link and lime on the star. Touch screens keep the normal cursor. Nothing autoplays, nothing parallaxes, nothing marquees.
+Two things move, and both answer the visitor. The cursor: a yellow moon in an electric-blue ring, on a fine pointer only, red on links and lime on the star. The online cards: lift on hover, sink on press. Nothing autoplays, nothing parallaxes. Reduced motion turns both off.
 
-## What the site does not invent
+## Facts
 
-No founder biography, no prices, no made-up inventory, no borrowed movie lines, no band logos. Hours, phone, email, Instagram, the 1996 date, and the address are the public facts. The voice can be weird. The facts stay plain.
+Founded in San Jose in 1992 by Reed and Lucy. Santa Cruz shop on Pacific Avenue since 1996. Terri ran it for more than a decade. New ownership since the COVID-19 lockdown. Stock spans the 1890s through the 1990s. Voted Best Vintage Clothing in Good Times’ Best of Santa Cruz over 20 times. Open every day, noon to six. No prices, no made-up inventory.

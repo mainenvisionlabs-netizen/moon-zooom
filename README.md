@@ -14,11 +14,19 @@ Open http://localhost:4173
 
 ## Pages
 
-- `index.html` — the night issue, seal as the hero frame
-- `racks.html` — clothing, jewelry, collectibles
+- `index.html` — home, seal as the hero frame
+- `shop.html` — clothing, jewelry, collectibles, and the online shops (`/racks.html` redirects here)
 - `story.html` — our story
 - `visit.html` — hours, address, phone
 - `night.html` — hidden page, linked from the star in the seal
 - `404.html` — missing page
 
-Hours, phone, email, and Instagram are the public listings for the store. Hours can change; the visit page says so.
+## Online
+
+- Instagram: https://www.instagram.com/moonzooom_sc/
+- Depop: https://www.depop.com/moonzooomsc/
+- eBay: https://www.ebay.com/usr/indigolace1939
+
+Each page carries the same links in its header (Instagram) and footer (all three). Update them everywhere if a handle changes.
+
+Hours, phone, email, and social handles are the public listings for the store. Hours can change; the visit page says so.

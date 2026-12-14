@@ -1,4 +1,7 @@
 {
+  "redirects": [
+    { "source": "/racks.html", "destination": "/shop.html", "permanent": true }
+  ],
   "headers": [
     {
       "source": "/(.*)",
