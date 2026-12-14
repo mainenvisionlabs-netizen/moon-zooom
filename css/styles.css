@@ -703,40 +703,34 @@ body > svg {
 }
 
 .district {
-  background: #e2bc64;
-  padding: clamp(0.85rem, 2vw, 1.2rem) 0;
+  padding: 0.65rem 0;
 }
 
 .district-grid {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr) auto;
-  gap: 0.8rem 1.15rem;
+  gap: 0.35rem 0.75rem;
   align-items: center;
-  padding: 0.85rem 0.95rem;
+  padding: 0.55rem 0.75rem;
   background: #1c160c;
-  box-shadow: 8px 8px 0 #2b3b4c;
+  border-left: 2px solid #e2bc64;
 }
 
 .district img {
-  width: 5.5rem;
+  width: 2.65rem;
   height: auto;
   display: block;
 }
 
 .district .kicker {
-  margin-bottom: 0.45rem;
+  margin-bottom: 0.2rem;
   color: #e2bc64;
-}
-
-.district h2 {
-  max-width: 16ch;
-  color: #e2bc64;
-  font-size: clamp(1.4rem, 2.1vw, 1.85rem);
+  font-size: 0.78rem;
 }
 
 .district-copy p:last-child {
   max-width: 38rem;
-  margin: 0.65rem 0 0;
+  margin: 0;
   color: var(--quiet);
   font-size: 0.98rem;
   line-height: 1.45;
@@ -744,23 +738,24 @@ body > svg {
 
 .district-actions {
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
+  flex-wrap: wrap;
+  align-items: center;
   gap: 0.75rem;
 }
 
 .district-actions .btn {
   margin: 0;
   padding: 0.62rem 0.85rem;
-  background: #e2bc64;
-  color: #1c160c;
+  background: transparent;
+  color: #e2bc64;
+  border: 1px solid currentColor;
   font-size: 1rem;
   white-space: nowrap;
 }
 
 .district-actions .btn:hover {
   background: var(--ink);
-  color: #1c160c;
+  color: var(--night);
 }
 
 .district-actions .more {
@@ -807,8 +802,8 @@ body > svg {
 
 .links {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.75rem;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -818,6 +813,7 @@ body > svg {
   --tilt: -1.1deg;
   display: flex;
   flex-direction: column;
+  height: 100%;
   min-height: 0;
   padding: 0;
   overflow: hidden;
@@ -833,6 +829,9 @@ body > svg {
 .link-ig .link-face { background: var(--pink); }
 .link-depop .link-face { background: var(--lime); }
 .link-ebay .link-face { background: var(--yellow); }
+.link-visit .link-face { background: var(--cyan); }
+.link-visit .link-go { color: var(--cyan); }
+.mark-map { background: var(--night); color: var(--cyan); }
 
 .links a:hover,
 .links a:focus-visible,
@@ -869,10 +868,11 @@ body > svg {
 
 .link-face {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
+  flex: 1;
   justify-content: space-between;
-  gap: 0.75rem;
-  padding: 1rem 1rem 0.95rem;
+  gap: 0.5rem;
+  padding: 0.85rem 0.75rem;
 }
 
 .link-go {
@@ -958,8 +958,8 @@ body > svg {
 .link-act {
   margin: 0;
   font-family: "Tilt Warp", sans-serif;
-  font-size: clamp(2.5rem, 3.3vw, 3.2rem);
-  line-height: 0.84;
+  font-size: clamp(1.4rem, 2.35vw, 2.15rem);
+  line-height: 1;
   letter-spacing: -0.04em;
 }
 
@@ -968,8 +968,9 @@ body > svg {
   margin-top: 0.45rem;
   font-family: "Special Elite", serif;
   font-style: normal;
-  font-size: 0.32em;
+  font-size: 0.75rem;
   letter-spacing: 0.02em;
+  overflow-wrap: anywhere;
 }
 
 .link-handle {
@@ -1488,6 +1489,16 @@ body > svg {
   margin: clamp(2rem, 6vw, 4.5rem) auto clamp(3rem, 7vw, 5rem);
 }
 
+.visit-stage > .visit-copy {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.visit-stage > .carla {
+  grid-column: 1;
+  grid-row: 1;
+}
+
 .visit-copy .where {
   margin: 0.8rem 0 0;
   font-size: clamp(1.25rem, 2.4vw, 1.7rem);
@@ -1661,8 +1672,7 @@ html.has-cursor button {
 }
 
 @media (max-width: 1080px) {
-  .best-grid,
-  .district-grid {
+  .best-grid {
     grid-template-columns: auto minmax(0, 1fr);
   }
 
@@ -1671,25 +1681,11 @@ html.has-cursor button {
     transform: none;
     animation: none;
   }
-
-  .district-actions {
-    grid-column: 1 / -1;
-    flex-direction: row;
-    flex-wrap: wrap;
-    align-items: center;
-  }
 }
 
 @media (max-width: 960px) {
   .links {
-    grid-template-columns: 1fr 1fr;
-    max-width: none;
-  }
-
-  .links li:last-child {
-    grid-column: 1 / -1;
-    width: calc(50% - 0.35rem);
-    justify-self: center;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .links li,
@@ -1882,17 +1878,25 @@ html.has-cursor button {
   }
 
   .district {
-    padding: 0.55rem 0;
+    padding: 0.4rem 0;
   }
 
   .district-grid {
-    gap: 0.45rem 0.55rem;
-    padding: 0.6rem 0.65rem;
-    box-shadow: 5px 5px 0 #2b3b4c;
+    grid-template-columns: auto minmax(0, 1fr);
   }
 
-  .district img {
-    width: 3.35rem;
+  .district-actions {
+    grid-column: 2;
+    gap: 0 0.75rem;
+    font-size: 0.88rem;
+  }
+
+  .district-actions .btn {
+    padding: 0.5rem 0;
+    border: 0;
+    font-size: inherit;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
   }
 
   .district-copy p:last-child {
@@ -1911,10 +1915,6 @@ html.has-cursor button {
 
   .links {
     gap: 0.55rem;
-  }
-
-  .links li:last-child {
-    width: calc(50% - 0.275rem);
   }
 
   .link-face {
@@ -2127,6 +2127,241 @@ html.has-cursor button {
   html,
   body {
     overflow-x: clip;
+  }
+}
+
+/* Phone layout: full-width reading, with grids for quick actions and photos. */
+@media (max-width: 600px) {
+  :root {
+    --bar: 7rem;
+  }
+
+  .bar {
+    padding-block: 0.45rem 0.3rem;
+    row-gap: 0.2rem;
+  }
+
+  .bar nav {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 0.15rem;
+    border-top: 1px solid #ffffff25;
+    padding-top: 0.2rem;
+  }
+
+  .bar nav a {
+    display: grid;
+    min-height: 44px;
+    place-items: center;
+    border-radius: 0.35rem;
+    font-size: clamp(0.82rem, 3.8vw, 1rem);
+    text-align: center;
+    white-space: normal;
+  }
+
+  .bar nav a[aria-current="page"] {
+    background: var(--yellow);
+    color: var(--night);
+    box-shadow: none;
+  }
+
+  .bar .word,
+  .bar .follow {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .stage {
+    min-height: 0;
+    padding: 0.35rem 0;
+  }
+
+  .frame {
+    width: min(76vw, 32svh, 19rem);
+  }
+
+  .stage .down {
+    position: static;
+    display: grid;
+    place-items: center;
+    min-height: 44px;
+    padding-inline: 0.6rem;
+  }
+
+  .wrap,
+  .visit-stage {
+    width: calc(100% - 1.75rem);
+  }
+
+  .opener,
+  .elsewhere-head,
+  .door-grid,
+  .story,
+  .shop-head,
+  .visit-stage {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .elsewhere {
+    padding: 1.35rem 0 1.8rem;
+  }
+
+  .elsewhere-head {
+    gap: 0.55rem;
+  }
+
+  .elsewhere h2 {
+    max-width: none;
+  }
+
+  .elsewhere h2 span {
+    display: inline;
+  }
+
+  .link-face {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    justify-content: stretch;
+    padding: 0.6rem 0.45rem;
+  }
+
+  .link-act {
+    font-size: clamp(1rem, 4.1vw, 1.35rem);
+  }
+
+  .link-act i {
+    margin-top: 0.3rem;
+    font-size: 0.72rem;
+  }
+
+  .links .mark {
+    width: clamp(1.95rem, 9.5vw, 2.55rem);
+    height: clamp(1.95rem, 9.5vw, 2.55rem);
+    border-radius: 0.65rem;
+  }
+
+  .links .mark-depop {
+    font-size: 0.8rem;
+  }
+
+  .links .arrow {
+    flex-shrink: 0;
+  }
+
+  h1,
+  .visit-copy h1,
+  .shop-head h1 {
+    font-size: clamp(2.2rem, 9vw, 3.25rem);
+  }
+
+  h2 {
+    font-size: clamp(1.55rem, 6vw, 2.15rem);
+  }
+
+  .lede,
+  .prose p,
+  .poster-copy p,
+  .page-head p,
+  .elsewhere-head p,
+  .door .quiet {
+    font-size: 1rem;
+  }
+
+  .facts li,
+  .reach {
+    font-size: 1rem;
+  }
+
+  .poster {
+    padding-inline: 0.875rem;
+  }
+
+  .poster:has(.poster-art),
+  .poster-pink:has(.poster-art) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .poster-pink .poster-art {
+    order: 0;
+  }
+
+  .poster-pink:has(.poster-art) .poster-copy {
+    justify-self: start;
+    text-align: left;
+  }
+
+  .poster-art,
+  .poster-pink .poster-art {
+    justify-self: start;
+    max-width: 28rem;
+    margin-top: 0;
+    transform: none;
+  }
+
+  .home .poster-art img {
+    aspect-ratio: 2 / 1;
+    object-fit: cover;
+    object-position: center 30%;
+  }
+
+  .poster-art:has(figcaption) {
+    width: min(76%, 18rem);
+    justify-self: center;
+  }
+
+  .shop-art,
+  .story-art {
+    width: min(62%, 14rem);
+    justify-self: start;
+  }
+
+  .years li {
+    grid-template-columns: minmax(0, 1fr);
+    font-size: 1rem;
+  }
+
+  .visit-stage > .visit-copy,
+  .visit-stage > .carla {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .door-grid .carla,
+  .visit-stage > .carla {
+    transform: none;
+    max-width: 30rem;
+  }
+
+  .visit-stage {
+    gap: 1.35rem;
+  }
+
+  .floor img {
+    height: auto;
+    aspect-ratio: 1;
+  }
+
+  .floor .span2 img {
+    height: auto;
+    aspect-ratio: 16 / 10;
+  }
+
+  .foot {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .foot p,
+  .colophon {
+    font-size: 0.92rem;
+    overflow-wrap: anywhere;
+  }
+
+  .opener,
+  .elsewhere,
+  .poster,
+  .tripp {
+    scroll-margin-top: calc(var(--bar) + 0.5rem);
   }
 }
 
