@@ -383,6 +383,59 @@ body > svg {
   color: var(--pink);
 }
 
+.pride {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.7rem;
+  margin: 0 0 1.6rem;
+}
+
+.pride img {
+  width: 8.75rem;
+  height: auto;
+  border: 2px solid var(--yellow);
+  box-shadow: 6px 6px 0 var(--red);
+}
+
+.pride p {
+  margin: 0;
+  max-width: 13rem;
+  text-align: right;
+  font-family: "Special Elite", serif;
+  font-size: 0.95rem;
+  color: var(--yellow);
+}
+
+.pride .btn {
+  margin-top: 0.15rem;
+}
+
+.dt {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  max-width: 22rem;
+  margin-top: 1.2rem;
+  padding: 0.4rem 0.95rem 0.4rem 0.4rem;
+  background: var(--yellow);
+  color: var(--night);
+  text-decoration: none;
+  font-family: "Tilt Warp", sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.15;
+}
+
+.dt img {
+  width: 2.8rem;
+  height: auto;
+  display: block;
+}
+
+.dt:hover {
+  background: var(--pink);
+}
+
 .award {
   display: grid;
   place-content: center;
@@ -1369,6 +1422,14 @@ html.has-cursor button {
   .shop-art {
     justify-self: start;
     max-width: 300px;
+  }
+
+  .pride {
+    align-items: flex-start;
+  }
+
+  .pride p {
+    text-align: left;
   }
 
   .award {
