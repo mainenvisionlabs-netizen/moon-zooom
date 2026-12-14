@@ -98,9 +98,9 @@
         <p>New arrivals land on Instagram first. Pieces are also listed in our Depop and eBay shops.</p>
       </div>
       <ul class="links">
-        <li><a class="link-ig" href="https://www.instagram.com/moonzooom_sc/" rel="noopener noreferrer" aria-label="Instagram. Follow @moonzooom_sc. Opens in a new tab." target="_blank"><span class="mark mark-ig" aria-hidden="true"><svg class="logo"><use href="#i-ig"/></svg></span><span class="link-act">Follow us<i>on Instagram · @moonzooom_sc</i></span><span class="link-handle">Opens Instagram<svg class="ico arrow"><use href="#i-arrow"/></svg></span></a></li>
-        <li><a class="link-depop" href="https://www.depop.com/moonzooomsc/" rel="noopener noreferrer" aria-label="Depop. Shop @moonzooomsc. Opens in a new tab." target="_blank"><span class="mark mark-depop" aria-hidden="true">depop</span><span class="link-act">Shop<i>on Depop · @moonzooomsc</i></span><span class="link-handle">Opens Depop<svg class="ico arrow"><use href="#i-arrow"/></svg></span></a></li>
-        <li><a class="link-ebay" href="https://www.ebay.com/usr/indigolace1939" rel="noopener noreferrer" aria-label="eBay. Shop seller indigolace1939. Opens in a new tab." target="_blank"><span class="mark mark-ebay" aria-hidden="true"><svg class="logo"><use href="#i-ebay"/></svg></span><span class="link-act">Shop<i>on eBay · indigolace1939</i></span><span class="link-handle">Opens eBay<svg class="ico arrow"><use href="#i-arrow"/></svg></span></a></li>
+        <li><a class="link-ig" href="https://www.instagram.com/moonzooom_sc/" rel="noopener noreferrer" aria-label="Instagram. Follow @moonzooom_sc. Opens in a new tab." target="_blank"><span class="link-face"><span class="mark mark-ig" aria-hidden="true"><svg class="logo"><use href="#i-ig"/></svg></span><span class="link-act">Follow us<i>@moonzooom_sc</i></span></span><span class="link-go">Instagram<svg class="ico arrow" aria-hidden="true"><use href="#i-arrow"/></svg></span></a></li>
+        <li><a class="link-depop" href="https://www.depop.com/moonzooomsc/" rel="noopener noreferrer" aria-label="Depop. Shop @moonzooomsc. Opens in a new tab." target="_blank"><span class="link-face"><span class="mark mark-depop" aria-hidden="true">depop</span><span class="link-act">Shop<i>@moonzooomsc</i></span></span><span class="link-go">Depop<svg class="ico arrow" aria-hidden="true"><use href="#i-arrow"/></svg></span></a></li>
+        <li><a class="link-ebay" href="https://www.ebay.com/usr/indigolace1939" rel="noopener noreferrer" aria-label="eBay. Shop seller indigolace1939. Opens in a new tab." target="_blank"><span class="link-face"><span class="mark mark-ebay" aria-hidden="true"><svg class="logo"><use href="#i-ebay"/></svg></span><span class="link-act">Shop<i>indigolace1939</i></span></span><span class="link-go">eBay<svg class="ico arrow" aria-hidden="true"><use href="#i-arrow"/></svg></span></a></li>
       </ul>
     </div>
   </section>
@@ -109,11 +109,6 @@
     <h1><span class="sr">Moon Zooom. </span><span>A home for</span><span class="sun">the weirdos.</span></h1>
     <p class="lede">Hand-curated vintage clothing, jewelry, and collectibles spanning a full century of fashion, from the 1890s through the 1990s. On Pacific Avenue in downtown Santa Cruz since 1996.</p>
     <div>
-      <div class="pride">
-        <img src="/img/good-times.jpg" width="675" height="900" alt="Good Times Best of Santa Cruz: a gold star and the words Best of Santa Cruz.">
-        <p>Best Vintage Clothing, more than 20 times.</p>
-        <a class="btn" href="https://vote.goodtimes.sc/" rel="noopener noreferrer" target="_blank">Vote in the Good Times poll</a>
-      </div>
       <ul class="facts">
         <li><span>Hours</span> Every day, 12–6</li>
         <li><span>Address</span> <a href="/visit.html">813 Pacific Ave, Santa Cruz</a></li>
@@ -122,7 +117,27 @@
     </div>
   </section>
 
-  <article class="poster poster-cyan" id="clothes">
+  <section class="best" aria-label="Best of Santa Cruz">
+    <div class="wrap">
+      <p class="best-banner">Good Times · Best of Santa Cruz · Best Vintage Clothing</p>
+      <div class="best-grid">
+        <img src="/img/good-times.jpg" width="675" height="900" alt="Good Times Best of Santa Cruz: a gold star and the words Best of Santa Cruz.">
+        <div class="best-copy">
+          <h2>Best Vintage Clothing.</h2>
+          <p class="best-count">20+<span>times, and counting</span></p>
+          <p class="best-note">Readers of Good Times have named Moon Zooom Best Vintage Clothing more than twenty times.</p>
+        </div>
+        <div class="best-vote">
+          <p class="kicker">The next poll</p>
+          <p class="best-vote-title">A vote from the avenue still counts.</p>
+          <p>Final voting opens December 28 and runs through January 31.</p>
+          <a class="btn" href="https://vote.goodtimes.sc/" rel="noopener noreferrer" target="_blank">Vote in the Good Times poll</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <article class="poster poster-cyan" id="clothes" data-mark="Clothing">
     <div class="poster-copy">
       <p class="kicker">Vintage clothing</p>
       <h2>A century on the racks.</h2>
@@ -132,7 +147,7 @@
     </div>
   </article>
 
-  <article class="poster poster-pink" id="jewels">
+  <article class="poster poster-pink" id="jewels" data-mark="Jewelry">
     <div class="poster-copy">
       <p class="kicker">Jewelry &amp; accessories</p>
       <h2>Metal with a memory.</h2>
@@ -141,7 +156,7 @@
     </div>
   </article>
 
-  <article class="poster poster-lime" id="odd">
+  <article class="poster poster-lime" id="odd" data-mark="Costume">
     <div class="poster-copy">
       <p class="kicker">Collectibles &amp; costume</p>
       <h2>Halloween, Burning Man, and the strange in between.</h2>
@@ -167,7 +182,21 @@
         <p class="quiet">Noon to six, seven days. Hours slip sometimes, so call if you are crossing town for something specific.</p>
         <p class="reach"><a href="tel:+18314238500">(831) 423-8500</a></p>
         <a class="btn" href="/visit.html">Plan your visit</a>
-        <a class="dt" href="https://downtownsantacruz.com/go/moonzooom" rel="noopener noreferrer" target="_blank"><img src="/img/downtown.svg" width="300" height="280" alt=""><span>On the Downtown Santa Cruz guide</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="district" aria-label="Downtown Santa Cruz">
+    <div class="wrap district-grid">
+      <img src="/img/downtown.svg" width="300" height="280" alt="Downtown Santa Cruz logo, DT over SC.">
+      <div class="district-copy">
+        <p class="kicker">Downtown Association of Santa Cruz</p>
+        <h2>On their guide, on the avenue.</h2>
+        <p>The Downtown Association keeps Moon Zooom on the Pacific Avenue guide, alongside the shops, the events, and the rest of the neighborhood.</p>
+      </div>
+      <div class="district-actions">
+        <a class="btn" href="https://downtownsantacruz.com/go/moonzooom" rel="noopener noreferrer" target="_blank">See us on the guide</a>
+        <a class="more" href="https://downtownsantacruz.com/about/downtown-association-of-santa-cruz" rel="noopener noreferrer" target="_blank">The association</a>
       </div>
     </div>
   </section>

@@ -483,6 +483,24 @@ body > svg {
 .poster-pink { background: var(--pink); }
 .poster-lime { background: var(--lime); color: #142000; }
 
+.poster[data-mark] {
+  grid-template-columns: minmax(0, 1.15fr) minmax(7.5rem, 0.85fr);
+  align-items: end;
+  overflow: hidden;
+}
+
+.poster[data-mark]::after {
+  content: attr(data-mark);
+  justify-self: end;
+  max-width: 6ch;
+  font-family: "Tilt Warp", sans-serif;
+  font-size: clamp(4.4rem, 8.6vw, 7.6rem);
+  line-height: 0.78;
+  letter-spacing: -0.05em;
+  color: var(--night);
+  text-align: right;
+}
+
 .poster:has(.poster-art) {
   grid-template-columns: minmax(10rem, 240px) minmax(0, 1fr);
 }
@@ -553,6 +571,187 @@ body > svg {
   color: var(--pink);
 }
 
+.best {
+  background:
+    radial-gradient(ellipse at 0% 30%, rgba(253, 194, 10, 0.2), transparent 28rem),
+    radial-gradient(ellipse at 100% 80%, rgba(227, 28, 16, 0.22), transparent 24rem),
+    #070604;
+  border-top: 4px solid var(--yellow);
+  border-bottom: 4px solid var(--red);
+  padding: clamp(2.2rem, 5vw, 3.4rem) 0 clamp(2.6rem, 5.5vw, 3.8rem);
+}
+
+.best-banner {
+  margin: 0 0 1.35rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid rgba(253, 194, 10, 0.45);
+  font-family: "Special Elite", serif;
+  font-size: 0.92rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--yellow);
+}
+
+.best-grid {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) minmax(17rem, 20.5rem);
+  gap: 1.25rem 2rem;
+  align-items: center;
+}
+
+.best img {
+  width: min(18.5rem, 32vw);
+  height: auto;
+  border: 3px solid var(--yellow);
+  box-shadow: 14px 14px 0 var(--red);
+  transform: rotate(-2.5deg);
+}
+
+.best-copy h2 {
+  max-width: 11ch;
+  color: var(--ink);
+}
+
+.best-count {
+  margin: 0.55rem 0 0;
+  font-family: "Tilt Warp", sans-serif;
+  font-size: clamp(4.2rem, 7.4vw, 6.4rem);
+  line-height: 0.78;
+  letter-spacing: -0.045em;
+  color: var(--yellow);
+  text-shadow: 0.045em 0.02em 0 var(--red);
+}
+
+.best-count span {
+  display: block;
+  margin-top: 0.4rem;
+  font-family: "Special Elite", serif;
+  font-size: 0.2em;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-shadow: none;
+  color: var(--ink);
+}
+
+.best-note {
+  max-width: 28rem;
+  margin: 0.85rem 0 0;
+  color: var(--quiet);
+  font-size: 1.12rem;
+  line-height: 1.45;
+}
+
+.best-vote {
+  display: flex;
+  flex-direction: column;
+  align-self: center;
+  justify-content: center;
+  padding: 1.35rem 1.2rem 1.25rem;
+  background: var(--yellow);
+  color: var(--night);
+  box-shadow: 10px 10px 0 var(--red);
+  transform: rotate(1.4deg);
+}
+
+.best-vote .kicker {
+  margin-bottom: 0.55rem;
+  color: var(--red);
+}
+
+.best-vote-title {
+  margin: 0;
+  font-family: "Tilt Warp", sans-serif;
+  font-size: clamp(1.85rem, 2.6vw, 2.35rem);
+  line-height: 0.9;
+  letter-spacing: -0.03em;
+}
+
+.best-vote p:not(.kicker):not(.best-vote-title) {
+  margin: 0.7rem 0 0;
+  color: var(--night);
+  font-size: 1.02rem;
+  line-height: 1.4;
+}
+
+.best-vote .btn {
+  align-self: flex-start;
+  margin-top: 1.15rem;
+  padding: 0.75rem 0.95rem;
+  background: var(--night);
+  color: var(--yellow);
+  font-size: 1.05rem;
+  white-space: nowrap;
+}
+
+.best-vote .btn:hover {
+  background: var(--red);
+  color: var(--ink);
+}
+
+.district {
+  background: #e2bc64;
+  padding: clamp(1.4rem, 3vw, 2rem) 0;
+}
+
+.district-grid {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 1.15rem 1.8rem;
+  align-items: center;
+  padding: 1.25rem 1.35rem;
+  background: #1c160c;
+  box-shadow: 12px 12px 0 #2b3b4c;
+}
+
+.district img {
+  width: 7.4rem;
+  height: auto;
+  display: block;
+}
+
+.district .kicker {
+  margin-bottom: 0.45rem;
+  color: #e2bc64;
+}
+
+.district h2 {
+  max-width: 14ch;
+  color: #e2bc64;
+}
+
+.district-copy p:last-child {
+  max-width: 38rem;
+  margin: 0.65rem 0 0;
+  color: var(--quiet);
+  font-size: 1.08rem;
+  line-height: 1.45;
+}
+
+.district-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.district-actions .btn {
+  margin: 0;
+  background: #e2bc64;
+  color: #1c160c;
+  white-space: nowrap;
+}
+
+.district-actions .btn:hover {
+  background: var(--ink);
+  color: #1c160c;
+}
+
+.district-actions .more {
+  margin: 0;
+  color: #e2bc64;
+  text-decoration-color: #e2bc64;
+}
+
 .elsewhere {
   background: #050505;
   padding: clamp(3.2rem, 7vw, 5.5rem) 0 clamp(3.8rem, 8vw, 6rem);
@@ -599,21 +798,22 @@ body > svg {
 }
 
 .links a {
-  --tilt: -1.6deg;
-  display: grid;
-  grid-template-rows: auto 1fr auto;
-  min-height: 18rem;
-  padding: 1.25rem 1.3rem 1.15rem;
+  --tilt: -1.1deg;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  padding: 0;
+  overflow: hidden;
   color: var(--night);
   text-decoration: none;
   border: 3px solid var(--night);
-  box-shadow: 10px 10px 0 var(--night);
+  box-shadow: 8px 8px 0 #000;
   transform: rotate(var(--tilt));
   transition: transform 0.14s ease, box-shadow 0.14s ease;
 }
 
-.links li:nth-child(2) a { --tilt: 1.3deg; }
-.links li:nth-child(3) a { --tilt: -0.8deg; }
+.links li:nth-child(2) a { --tilt: 1deg; }
+.links li:nth-child(3) a { --tilt: -0.6deg; }
 
 .link-ig { background: var(--pink); }
 .link-depop { background: var(--lime); }
@@ -647,8 +847,41 @@ body > svg {
 }
 
 .links .mark {
-  justify-self: start;
+  width: 3.25rem;
+  height: 3.25rem;
+  border-radius: 0.85rem;
+  flex: none;
 }
+
+.links .mark-depop {
+  font-size: 0.92rem;
+}
+
+.link-face {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 1rem 1rem 0.95rem;
+}
+
+.link-go {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin-top: auto;
+  padding: 0.55rem 0.9rem;
+  background: var(--night);
+  font-family: "Special Elite", serif;
+  font-size: 0.95rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.link-ig .link-go { color: var(--pink); }
+.link-depop .link-go { color: var(--lime); }
+.link-ebay .link-go { color: var(--yellow); }
 
 .mark-depop {
   background: #ff2300;
@@ -713,21 +946,20 @@ body > svg {
 }
 
 .link-act {
-  align-self: end;
-  margin-top: 1.5rem;
+  margin: 0;
   font-family: "Tilt Warp", sans-serif;
-  font-size: clamp(2.7rem, 4.6vw, 3.7rem);
+  font-size: clamp(2.5rem, 3.3vw, 3.2rem);
   line-height: 0.84;
-  letter-spacing: -0.035em;
+  letter-spacing: -0.04em;
 }
 
 .link-act i {
   display: block;
-  margin-top: 0.3rem;
-  font-family: "Figtree", "Segoe UI", sans-serif;
-  font-style: italic;
-  font-size: 0.42em;
-  letter-spacing: 0;
+  margin-top: 0.45rem;
+  font-family: "Special Elite", serif;
+  font-style: normal;
+  font-size: 0.32em;
+  letter-spacing: 0.02em;
 }
 
 .link-handle {
@@ -735,19 +967,20 @@ body > svg {
   justify-content: space-between;
   align-items: center;
   gap: 0.75rem;
-  margin-top: 1rem;
-  padding-top: 0.65rem;
-  border-top: 2px solid var(--night);
+  margin: 0.15rem 0 0;
+  padding: 0;
+  border: 0;
   font-family: "Special Elite", serif;
-  font-size: 1rem;
-  letter-spacing: 0.03em;
+  font-size: 0.95rem;
+  letter-spacing: 0.02em;
   overflow-wrap: anywhere;
 }
 
 .links .arrow {
-  width: 1.5rem;
-  height: 1.5rem;
+  width: 1.25rem;
+  height: 1.25rem;
   stroke-width: 2.6;
+  color: inherit;
   transition: transform 0.14s ease;
 }
 
@@ -1379,14 +1612,45 @@ html.has-cursor button {
   }
 }
 
+@media (max-width: 1080px) {
+  .best-grid,
+  .district-grid {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .best-vote {
+    grid-column: 1 / -1;
+    transform: none;
+  }
+
+  .district-actions {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+}
+
 @media (max-width: 960px) {
   .links {
     grid-template-columns: 1fr;
-    max-width: 34rem;
+    max-width: none;
+  }
+
+  .links li,
+  .links a,
+  .link-face,
+  .link-act {
+    min-width: 0;
   }
 
   .links a {
     min-height: 0;
+    transform: none;
+  }
+
+  .link-act {
+    font-size: 2.2rem;
   }
 }
 
@@ -1403,6 +1667,8 @@ html.has-cursor button {
   .poster,
   .poster-pink,
   .visit-stage,
+  .best-grid,
+  .district-grid,
   .elsewhere-head,
   .story,
   .shop-head,
@@ -1470,6 +1736,27 @@ html.has-cursor button {
     text-align: left;
   }
 
+  .poster[data-mark]::after {
+    justify-self: start;
+    text-align: left;
+    max-width: 100%;
+    font-size: clamp(2.3rem, 10.5vw, 3.2rem);
+  }
+
+  .best img {
+    width: min(16rem, 72vw);
+  }
+
+  .best-vote {
+    transform: none;
+  }
+
+  .district-actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
   .seal {
     justify-self: start;
   }
@@ -1497,6 +1784,8 @@ html.has-cursor button {
   .award,
   .carla,
   .poster-art,
+  .best img,
+  .best-vote,
   .links a,
   .links a:hover,
   .links a:active,
