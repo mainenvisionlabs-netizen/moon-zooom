@@ -1466,12 +1466,6 @@ body > svg {
   line-height: 1.2;
 }
 
-.rack-note {
-  margin: 0.8rem 0 0;
-  font-style: italic;
-  font-size: 1.15rem;
-}
-
 .fine {
   margin: 0;
   padding: 1.6rem 0 2.8rem;
