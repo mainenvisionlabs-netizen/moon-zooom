@@ -67,7 +67,7 @@ Two things move, and both answer the visitor. The cursor: a yellow moon in an el
 
 ## Facts
 
-Founded in San Jose in 1992 by Reed and Lucy. Santa Cruz shop on Pacific Avenue since 1996. Terri ran it for more than a decade. New ownership since the COVID-19 lockdown. Stock spans the 1890s through the 1990s. Voted Best Vintage Clothing in Good Times’ Best of Santa Cruz over 20 times. Open every day, noon to six. No prices, no made-up inventory.
+Founded in San Jose in 1992 by Reed and Lucy. Santa Cruz shop on Pacific Avenue since 1996. Terri ran it for more than a decade. New ownership since the COVID-19 lockdown. Stock spans the 1890s through the 1990s. Voted Best Vintage Clothing in Good Times’ Best of Santa Cruz over 20 times. Open every day, 11 a.m. to 6 p.m. No prices, no made-up inventory.
 
 ## Photos and outbound marks
 
