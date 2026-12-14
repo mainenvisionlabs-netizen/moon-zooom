@@ -32,7 +32,7 @@ Body text on black is `#F4EFE4`. Secondary text is `#D8D2C6`. Poster and card ty
 ## Type
 
 - **Tilt Warp** for headlines, the wordmark, buttons, card verbs, and the big poster numbers. The psychedelic lettering: warped, groovy, still readable at poster size. Long sentences do not use it.
-- **Newsreader** for everything you actually read. Editorial, a little luxurious, italic when the shop is being wry.
+- **Figtree** for everything you actually read. A plain, modern sans so the warped headlines stay the loud part. Italic when the shop is being wry.
 - **Special Elite** for the ticket, kickers, handles, facts, and the side mark. Printed ephemera.
 
 Body text stays on a straight baseline. The groove is in the letterforms, the two-line headline (second line in yellow, printed slightly out of register), and the seal itself.
@@ -42,7 +42,7 @@ Body text stays on a straight baseline. The groove is in the letterforms, the tw
 Instagram, Depop, and eBay are the shop’s reach beyond Pacific Avenue, so they get three placements:
 
 - **Header, every page.** A pink “Follow us” pill that goes straight to Instagram.
-- **“The racks don’t close at six.”** A purple halftone section with three oversized cards: pink Instagram, lime Depop, yellow eBay. Each card is a sticker slapped slightly crooked, with a hard black shadow. On hover it straightens and lifts; on press it sinks into its shadow like a real button. With reduced motion asked for, the cards sit flat and still. It appears on Home, Shop, and Visit.
+- **“The racks don’t close at six.”** On the home page this sits on black, directly under the seal. Three oversized cards: pink Instagram, lime Depop, yellow eBay. Each card is a sticker slapped slightly crooked, with a hard black shadow. On hover it straightens and lifts; on press it sinks into its shadow like a real button. With reduced motion asked for, the cards sit flat and still. It appears on Home, Shop, and Visit.
 - **Footer, every page.** Three outlined chips.
 
 Instagram has no link or API that makes a visitor follow an account automatically, and doing it without their tap would be a violation of Instagram’s rules. The cards link to the profile; on a phone that opens the Instagram app on the profile, where Follow is one tap.

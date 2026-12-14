@@ -1,25 +1,25 @@
 @font-face {
-  font-family: "Newsreader";
+  font-family: "Figtree";
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("../fonts/newsreader-400-latin.woff2") format("woff2");
+  src: url("../fonts/figtree-400-latin.woff2") format("woff2");
 }
 
 @font-face {
-  font-family: "Newsreader";
+  font-family: "Figtree";
   font-style: italic;
   font-weight: 400;
   font-display: swap;
-  src: url("../fonts/newsreader-400i-latin.woff2") format("woff2");
+  src: url("../fonts/figtree-400i-latin.woff2") format("woff2");
 }
 
 @font-face {
-  font-family: "Newsreader";
+  font-family: "Figtree";
   font-style: normal;
   font-weight: 600;
   font-display: swap;
-  src: url("../fonts/newsreader-600-latin.woff2") format("woff2");
+  src: url("../fonts/figtree-600-latin.woff2") format("woff2");
 }
 
 @font-face {
@@ -70,7 +70,7 @@ body {
   margin: 0;
   background: var(--void);
   color: var(--ink);
-  font: 400 1.125rem/1.6 "Newsreader", Georgia, serif;
+  font: 400 1.125rem/1.6 "Figtree", "Segoe UI", sans-serif;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
 }
@@ -170,6 +170,13 @@ a {
   text-shadow: 0.05em 0.02em 0 var(--violet), -0.038em 0 0 var(--cyan);
 }
 
+body > svg {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
 .bar {
   position: sticky;
   top: 0;
@@ -178,14 +185,13 @@ a {
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0.4rem 1.25rem;
-  min-height: var(--bar);
-  padding: 0.7rem 1.2rem;
-  padding-top: max(0.7rem, env(safe-area-inset-top));
-  background: rgba(5, 5, 5, 0.96);
+  gap: 0.35rem 1.25rem;
+  margin: 0;
+  min-height: 0;
+  padding: 0.55rem 1.15rem;
+  background: #050505;
   color: var(--ink);
   border-bottom: 2px solid var(--yellow);
-  backdrop-filter: blur(10px);
 }
 
 .word {
@@ -208,11 +214,10 @@ a {
 }
 
 .bar nav a {
-  font-family: "Newsreader", Georgia, serif;
-  font-weight: 600;
-  font-size: 0.95rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  font-family: "Tilt Warp", sans-serif;
+  font-weight: 400;
+  font-size: 1.15rem;
+  letter-spacing: 0.01em;
   text-decoration: none;
   color: var(--ink);
 }
@@ -499,9 +504,7 @@ a {
 }
 
 .elsewhere {
-  background-color: var(--violet);
-  background-image: radial-gradient(rgba(5, 5, 5, 0.24) 1.2px, transparent 1.7px);
-  background-size: 14px 14px;
+  background: #050505;
   padding: clamp(3.2rem, 7vw, 5.5rem) 0 clamp(3.8rem, 8vw, 6rem);
   scroll-margin-top: 4.5rem;
 }
@@ -595,7 +598,8 @@ a {
 .link-act i {
   display: block;
   margin-top: 0.3rem;
-  font-family: "Newsreader", Georgia, serif;
+  font-family: "Figtree", "Segoe UI", sans-serif;
+  font-style: italic;
   font-size: 0.42em;
   letter-spacing: 0;
 }
@@ -747,7 +751,7 @@ a {
 }
 
 .foot h2 {
-  font-family: "Newsreader", Georgia, serif;
+  font-family: "Figtree", "Segoe UI", sans-serif;
   font-weight: 600;
   font-size: 0.78rem;
   letter-spacing: 0.16em;
