@@ -40,10 +40,21 @@
 </script>
 </head>
 <body>
-<svg hidden aria-hidden="true">
-  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="0.6" fill="currentColor"/></symbol>
-  <symbol id="i-hanger" viewBox="0 0 24 24"><path d="M10 6.5a2 2 0 1 1 2 2v1.6"/><path d="M12 10.1 2.8 16.6a1 1 0 0 0 .6 1.8h17.2a1 1 0 0 0 .6-1.8z"/></symbol>
-  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12.2V4a1 1 0 0 1 1-1h8.2a1 1 0 0 1 .7.3l8 8a1 1 0 0 1 0 1.4l-8.2 8.2a1 1 0 0 1-1.4 0l-8-8a1 1 0 0 1-.3-.7z"/><circle cx="8" cy="8" r="1.6"/></symbol>
+<svg aria-hidden="true">
+  <defs>
+    <linearGradient id="ebay-g" x1="0" y1="12" x2="24" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e53238"/>
+      <stop offset="0.23" stop-color="#e53238"/>
+      <stop offset="0.27" stop-color="#0064d2"/>
+      <stop offset="0.49" stop-color="#0064d2"/>
+      <stop offset="0.53" stop-color="#f5af02"/>
+      <stop offset="0.75" stop-color="#f5af02"/>
+      <stop offset="0.79" stop-color="#86b817"/>
+      <stop offset="1" stop-color="#86b817"/>
+    </linearGradient>
+  </defs>
+    <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.05" y="3.05" width="17.9" height="17.9" rx="5.15" fill="none" stroke="currentColor" stroke-width="1.85"/><circle cx="12" cy="12.15" r="4.05" fill="none" stroke="currentColor" stroke-width="1.85"/><circle cx="17.25" cy="6.75" r="1.08" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-ebay" viewBox="0 7 24 10"><path fill="url(#ebay-g)" d="M6.056 12.132v-4.92h1.2v3.026c.59-.703 1.402-.906 2.202-.906 1.34 0 2.828.904 2.828 2.855 0 .233-.015.457-.06.668.24-.953 1.274-1.305 2.896-1.344.51-.018 1.095-.018 1.56-.018v-.135c0-.885-.556-1.244-1.53-1.244-.72 0-1.245.3-1.305.81h-1.275c.136-1.29 1.5-1.62 2.686-1.62 1.064 0 1.995.27 2.415 1.02l-.436-.84h1.41l2.055 4.125 2.055-4.126H24l-3.72 7.305h-1.346l1.07-2.04-2.33-4.38c.13.255.2.555.2.93v2.46c0 .346.01.69.04 1.005H16.8a6.543 6.543 0 01-.046-.765c-.603.734-1.32.96-2.32.96-1.48 0-2.272-.78-2.272-1.695 0-.15.015-.284.037-.405-.3 1.246-1.36 2.086-2.767 2.086-.87 0-1.694-.315-2.2-.93 0 .24-.015.494-.04.734h-1.18c.02-.39.04-.855.04-1.245v-1.05h-4.83c.065 1.095.818 1.74 1.853 1.74.718 0 1.355-.3 1.568-.93h1.24c-.24 1.29-1.61 1.725-2.79 1.725C.95 15.009 0 13.822 0 12.232c0-1.754.982-2.91 3.116-2.91 1.688 0 2.93.886 2.94 2.806v.005zm9.137.183c-1.095.034-1.77.233-1.77.95 0 .465.36.97 1.305.97 1.26 0 1.935-.69 1.935-1.814v-.13c-.45 0-.99.006-1.484.022h.012zm-6.06 1.875c1.11 0 1.876-.806 1.876-2.02s-.768-2.02-1.893-2.02c-1.11 0-1.89.806-1.89 2.02s.765 2.02 1.875 2.02h.03zm-4.35-2.514c-.044-1.125-.854-1.546-1.725-1.546-.944 0-1.694.474-1.815 1.546z"/></symbol>
   <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
 </svg>
 <a class="skip" href="#main">Skip to content</a>
@@ -53,29 +64,30 @@
   <nav aria-label="Main">
     <a href="/">Home</a>
     <a href="/shop.html">Shop</a>
+    <a href="/inside.html">Inside</a>
     <a href="/story.html">Our Story</a>
     <a href="/visit.html" aria-current="page">Visit</a>
   </nav>
-  <a class="follow" href="https://www.instagram.com/moonzooom_sc/" rel="noopener noreferrer" target="_blank"><svg class="ico"><use href="#i-ig"/></svg>Follow us</a>
+  <a class="follow" href="https://www.instagram.com/moonzooom_sc/" rel="noopener noreferrer" target="_blank" aria-label="Instagram, @moonzooom_sc, opens in a new tab"><span class="mark mark-ig mini" aria-hidden="true"><svg class="logo"><use href="#i-ig"/></svg></span>Instagram</a>
 </header>
 
 <main id="main" class="visit-stage">
-  <article class="ticket">
-    <p class="stamp">Admit one</p>
-    <p class="kicker">Hours</p>
-    <p class="hours"><b>Every day</b>12–6</p>
-    <p>Noon to six. The hours sometimes shift. If you are making the trip for something specific, call first.</p>
-  </article>
+  <figure class="carla">
+    <img src="/img/front.jpg" width="1600" height="1200" alt="The Moon Zooom storefront at 813 Pacific Avenue: maroon awnings lettered Moon Zooom, a brick front, and a window of mannequins and colored lights.">
+    <figcaption>The awning is maroon. The door is at 813. <a href="/inside.html">See inside.</a></figcaption>
+  </figure>
   <div class="visit-copy">
     <p class="kicker">Visit</p>
     <h1><span>813 Pacific</span><span class="sun">Avenue.</span></h1>
     <p class="where">Santa Cruz, California 95060</p>
-    <p class="fine">Downtown, on the avenue, with the bay’s weather still in the air. Look for the round seal on the glass: astronauts, a volcano, and a circle of red mouths.</p>
+    <p class="hours"><b>Open every day</b>12–6</p>
+    <p class="fine">Noon to six. The hours sometimes shift, so if you are making the trip for something specific, call first. Downtown, on the avenue: look for the round seal on the glass, with astronauts, a volcano, and a circle of red mouths.</p>
     <ul class="reach">
       <li><a href="tel:+18314238500">(831) 423-8500</a></li>
       <li><a href="mailto:moonzooomsc@gmail.com">moonzooomsc@gmail.com</a></li>
       <li><a href="https://www.google.com/maps/search/?api=1&amp;query=813+Pacific+Avenue+Santa+Cruz+CA+95060" rel="noopener noreferrer" target="_blank">Directions</a></li>
     </ul>
+    <p class="downtown">While you are downtown, the <a href="https://downtownsantacruz.com/about/downtown-association-of-santa-cruz" rel="noopener noreferrer" target="_blank">Downtown Association of Santa Cruz</a> has parking, events, and the rest of the neighborhood.</p>
   </div>
 </main>
 
@@ -89,9 +101,9 @@
       <p>New arrivals land on Instagram first. Pieces are also listed in our Depop and eBay shops.</p>
     </div>
     <ul class="links">
-      <li><a class="link-ig" href="https://www.instagram.com/moonzooom_sc/" rel="noopener noreferrer" aria-label="Follow Moon Zooom on Instagram, @moonzooom_sc" target="_blank"><svg class="ico"><use href="#i-ig"/></svg><span class="link-act">Follow<i>on Instagram</i></span><span class="link-handle">@moonzooom_sc<svg class="ico arrow"><use href="#i-arrow"/></svg></span></a></li>
-      <li><a class="link-depop" href="https://www.depop.com/moonzooomsc/" rel="noopener noreferrer" aria-label="Shop Moon Zooom on Depop, @moonzooomsc" target="_blank"><svg class="ico"><use href="#i-hanger"/></svg><span class="link-act">Shop<i>on Depop</i></span><span class="link-handle">@moonzooomsc<svg class="ico arrow"><use href="#i-arrow"/></svg></span></a></li>
-      <li><a class="link-ebay" href="https://www.ebay.com/usr/indigolace1939" rel="noopener noreferrer" aria-label="Shop Moon Zooom on eBay, seller indigolace1939" target="_blank"><svg class="ico"><use href="#i-tag"/></svg><span class="link-act">Shop<i>on eBay</i></span><span class="link-handle">indigolace1939<svg class="ico arrow"><use href="#i-arrow"/></svg></span></a></li>
+      <li><a class="link-ig" href="https://www.instagram.com/moonzooom_sc/" rel="noopener noreferrer" aria-label="Instagram. Follow @moonzooom_sc. Opens in a new tab." target="_blank"><span class="mark mark-ig" aria-hidden="true"><svg class="logo"><use href="#i-ig"/></svg></span><span class="link-act">Instagram<i>Follow @moonzooom_sc</i></span><span class="link-handle">Opens Instagram<svg class="ico arrow"><use href="#i-arrow"/></svg></span></a></li>
+      <li><a class="link-depop" href="https://www.depop.com/moonzooomsc/" rel="noopener noreferrer" aria-label="Depop. Shop @moonzooomsc. Opens in a new tab." target="_blank"><span class="mark mark-depop" aria-hidden="true">depop</span><span class="link-act">Depop<i>Shop @moonzooomsc</i></span><span class="link-handle">Opens Depop<svg class="ico arrow"><use href="#i-arrow"/></svg></span></a></li>
+      <li><a class="link-ebay" href="https://www.ebay.com/usr/indigolace1939" rel="noopener noreferrer" aria-label="eBay. Shop seller indigolace1939. Opens in a new tab." target="_blank"><span class="mark mark-ebay" aria-hidden="true"><svg class="logo"><use href="#i-ebay"/></svg></span><span class="link-act">eBay<i>Shop indigolace1939</i></span><span class="link-handle">Opens eBay<svg class="ico arrow"><use href="#i-arrow"/></svg></span></a></li>
     </ul>
   </div>
 </section>
@@ -101,10 +113,11 @@
     <div>
       <p class="seat">Moon Zooom</p>
       <p>813 Pacific Avenue<br>Santa Cruz, CA 95060<br><a href="tel:+18314238500">(831) 423-8500</a></p>
+      <p>Find us in <a href="https://downtownsantacruz.com/about/downtown-association-of-santa-cruz" rel="noopener noreferrer" target="_blank">Downtown Santa Cruz</a>.</p>
       <ul class="socials">
-        <li><a href="https://www.instagram.com/moonzooom_sc/" rel="noopener noreferrer" target="_blank"><svg class="ico"><use href="#i-ig"/></svg>Instagram</a></li>
-        <li><a href="https://www.depop.com/moonzooomsc/" rel="noopener noreferrer" target="_blank"><svg class="ico"><use href="#i-hanger"/></svg>Depop</a></li>
-        <li><a href="https://www.ebay.com/usr/indigolace1939" rel="noopener noreferrer" target="_blank"><svg class="ico"><use href="#i-tag"/></svg>eBay</a></li>
+        <li><a href="https://www.instagram.com/moonzooom_sc/" rel="noopener noreferrer" target="_blank"><span class="mark mark-ig mini" aria-hidden="true"><svg class="logo"><use href="#i-ig"/></svg></span>Instagram</a></li>
+        <li><a href="https://www.depop.com/moonzooomsc/" rel="noopener noreferrer" target="_blank"><span class="mark mark-depop mini" aria-hidden="true">depop</span>Depop</a></li>
+        <li><a href="https://www.ebay.com/usr/indigolace1939" rel="noopener noreferrer" target="_blank"><span class="mark mark-ebay mini" aria-hidden="true"><svg class="logo"><use href="#i-ebay"/></svg></span>eBay</a></li>
       </ul>
     </div>
     <div>
