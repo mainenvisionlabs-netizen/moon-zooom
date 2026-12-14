@@ -572,10 +572,7 @@ body > svg {
 }
 
 .best {
-  background:
-    radial-gradient(ellipse at 0% 30%, rgba(253, 194, 10, 0.2), transparent 28rem),
-    radial-gradient(ellipse at 100% 80%, rgba(227, 28, 16, 0.22), transparent 24rem),
-    #070604;
+  background: #070604;
   border-top: 4px solid var(--yellow);
   border-bottom: 4px solid var(--red);
   padding: clamp(2.2rem, 5vw, 3.4rem) 0 clamp(2.6rem, 5.5vw, 3.8rem);
@@ -807,13 +804,15 @@ body > svg {
   color: var(--night);
   text-decoration: none;
   border: 3px solid var(--night);
-  box-shadow: 8px 8px 0 #000;
-  transform: rotate(var(--tilt));
-  transition: transform 0.14s ease, box-shadow 0.14s ease;
+  box-shadow: none;
+  transform: none;
+  transition: transform 0.14s ease;
 }
 
-.links li:nth-child(2) a { --tilt: 1deg; }
-.links li:nth-child(3) a { --tilt: -0.6deg; }
+.links li:nth-child(2) a,
+.links li:nth-child(3) a {
+  --tilt: 0deg;
+}
 
 .link-ig { background: var(--pink); }
 .link-depop { background: var(--lime); }
@@ -821,13 +820,11 @@ body > svg {
 
 .links a:hover,
 .links a:focus-visible {
-  transform: rotate(0) translate(-3px, -3px);
-  box-shadow: 14px 14px 0 var(--night);
+  transform: translate(-2px, -2px);
 }
 
 .links a:active {
-  transform: rotate(0) translate(7px, 7px);
-  box-shadow: 3px 3px 0 var(--night);
+  transform: translate(2px, 2px);
 }
 
 .mark {
