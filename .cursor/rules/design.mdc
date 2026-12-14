@@ -1,0 +1,11 @@
+---
+description: Preserve the owner-approved Moon Zooom design
+alwaysApply: true
+---
+
+# Locked site design
+
+The approved visual baseline is Git commit `9c2fa97053b3708b361e436a550fed61f04f3e0a`.
+Preserve the rendered site on phones and desktop unless the owner explicitly requests a design change. Keep the layouts, section order, breakpoints, navigation, typography, colors, artwork and crops, spacing, and interactions.
+
+Maintenance may change asset delivery, metadata, security headers, or implementation without changing the design. Compare affected pages against the baseline or a later explicitly approved design at phone and desktop sizes. The separate copy rule still applies.

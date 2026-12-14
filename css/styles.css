@@ -350,6 +350,22 @@ body > svg {
   color: var(--yellow);
 }
 
+.buy-note {
+  grid-column: 1 / -1;
+  justify-self: start;
+  margin: 0;
+  padding: 0.6rem 0.85rem;
+  border-left: 3px solid var(--lime);
+  background: var(--night);
+  color: var(--quiet);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.buy-note strong {
+  color: var(--lime);
+}
+
 .facts {
   margin: 0;
   padding: 0;

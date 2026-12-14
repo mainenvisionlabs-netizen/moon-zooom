@@ -9,12 +9,17 @@
 <meta property="og:title" content="MOON ZOOOM">
 <meta property="og:description" content="Hand-curated vintage from the 1890s through the 1990s. 813 Pacific Avenue, Santa Cruz, since 1996.">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Moon Zooom">
 <meta property="og:locale" content="en_US">
-<meta property="og:url" content="https://moon-zooom.vercel.app/">
-<meta property="og:image" content="https://moon-zooom.vercel.app/img/emblem.jpg">
-<link rel="canonical" href="https://moon-zooom.vercel.app/">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="/img/emblem.jpg" as="image">
+<meta property="og:url" content="https://moonzooomsc.com/">
+<meta property="og:image" content="https://moonzooomsc.com/img/emblem.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="1024">
+<meta property="og:image:alt" content="Moon Zooom’s illustrated vintage clothing shop seal.">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://moonzooomsc.com/">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
 <link rel="preload" href="/fonts/tilt-warp-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/figtree-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/styles.css">
@@ -22,9 +27,10 @@
 {
   "@context": "https://schema.org",
   "@type": "ClothingStore",
+  "@id": "https://moonzooomsc.com/#store",
   "name": "Moon Zooom",
-  "url": "https://moon-zooom.vercel.app/",
-  "image": "https://moon-zooom.vercel.app/img/emblem.jpg",
+  "url": "https://moonzooomsc.com/",
+  "image": "https://moonzooomsc.com/img/emblem.jpg",
   "description": "Hand-curated vintage clothing, jewelry, and collectibles from the 1890s through the 1990s, in downtown Santa Cruz.",
   "foundingDate": "1992",
   "telephone": "+1-831-423-8500",
@@ -82,7 +88,7 @@
   <section class="stage" aria-label="The Moon Zooom seal">
     <p class="edge">Santa Cruz · since 1996</p>
     <div class="frame">
-      <img src="/img/emblem.jpg" width="1024" height="1024" alt="Moon Zooom seal. A circular comic scene: astronauts sledding a snowy peak under the Earth, a satellite, a red volcano, and a ring of fanged mouths. Lettering reads Moon Zooom, Vintage Clothing Since 1996, 813 Pacific Ave, Santa Cruz.">
+      <img src="/img/emblem.webp" srcset="/img/emblem-384.webp 384w, /img/emblem-640.webp 640w, /img/emblem.webp 1024w" sizes="(max-width: 600px) min(76vw, 32svh, 19rem), min(100vw, calc(100svh - 3.35rem))" fetchpriority="high" width="1024" height="1024" alt="Moon Zooom seal. A circular comic scene: astronauts sledding a snowy peak under the Earth, a satellite, a red volcano, and a ring of fanged mouths. Lettering reads Moon Zooom, Vintage Clothing Since 1996, 813 Pacific Ave, Santa Cruz.">
       <a class="star" href="/night.html"><span class="sr">A small star beside the Earth</span></a>
     </div>
     <a class="down" href="#welcome">Come in</a>
@@ -117,13 +123,14 @@
       </ul>
     </div>
     <p class="run">The longest-running vintage clothing store in Santa Cruz, 30+ years.</p>
+    <p class="buy-note"><strong>We buy vintage clothing for cash.</strong> Mondays, Tuesdays, and Fridays.</p>
   </section>
 
   <section class="best" aria-label="Best of Santa Cruz">
     <div class="wrap">
       <p class="best-banner">Good Times · Best of Santa Cruz · Best Vintage Clothing</p>
       <div class="best-grid">
-        <img src="/img/good-times.jpg" width="675" height="900" alt="Good Times Best of Santa Cruz: a gold star and the words Best of Santa Cruz.">
+        <img loading="lazy" decoding="async" src="/img/good-times.webp" width="675" height="900" alt="Good Times Best of Santa Cruz: a gold star and the words Best of Santa Cruz.">
         <div class="best-copy">
           <h2>Best Vintage Clothing.</h2>
           <p class="best-count">20+<span>times, and counting</span></p>
@@ -141,7 +148,7 @@
 
   <article class="poster poster-cyan" id="clothes">
     <figure class="poster-art">
-      <img src="/img/inside/denim.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="Vintage denim and clothing on the racks inside Moon Zooom.">
+      <img src="/img/inside/denim.webp" srcset="/img/inside/denim-640.webp 640w, /img/inside/denim.webp 1600w" sizes="(max-width: 600px) min(calc(100vw - 1.75rem), 28rem), (max-width: 800px) 42vw, 320px" width="1600" height="1200" loading="lazy" decoding="async" alt="Vintage denim and clothing on the racks inside Moon Zooom.">
     </figure>
     <div class="poster-copy">
       <p class="kicker">Vintage clothing</p>
@@ -154,7 +161,7 @@
 
   <article class="poster poster-pink" id="jewels">
     <figure class="poster-art">
-      <img src="/img/inside/case.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="The jewelry case at Moon Zooom.">
+      <img src="/img/inside/case.webp" srcset="/img/inside/case-640.webp 640w, /img/inside/case.webp 1200w" sizes="(max-width: 600px) min(calc(100vw - 1.75rem), 28rem), (max-width: 800px) 42vw, 320px" width="1200" height="1600" loading="lazy" decoding="async" alt="The jewelry case at Moon Zooom.">
     </figure>
     <div class="poster-copy">
       <p class="kicker">Jewelry &amp; accessories</p>
@@ -166,7 +173,7 @@
 
   <article class="poster poster-lime" id="odd">
     <figure class="poster-art">
-      <img src="/img/inside/bats.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="Bat figures and curious pieces on display in the shop.">
+      <img src="/img/inside/bats.webp" srcset="/img/inside/bats-640.webp 640w, /img/inside/bats.webp 1200w" sizes="(max-width: 600px) min(calc(100vw - 1.75rem), 28rem), (max-width: 800px) 42vw, 320px" width="1200" height="1600" loading="lazy" decoding="async" alt="Bat figures and curious pieces on display in the shop.">
     </figure>
     <div class="poster-copy">
       <p class="kicker">Collectibles &amp; costume</p>
@@ -184,7 +191,7 @@
   <section class="door">
     <div class="wrap door-grid">
       <figure class="carla">
-        <img src="/img/santa-carla.jpg" width="1600" height="808" loading="lazy" decoding="async" alt="A painted 'Welcome to Santa Carla' mural of the Santa Cruz coastline, with a wharf, a lighthouse, and the bay, tagged in red with 'Murder capital of the world'.">
+        <img src="/img/santa-carla.webp" srcset="/img/santa-carla-768.webp 768w, /img/santa-carla.webp 1600w" sizes="(max-width: 600px) calc(100vw - 1.75rem), (max-width: 1160px) 45vw, 510px" width="1600" height="808" loading="lazy" decoding="async" alt="A painted 'Welcome to Santa Carla' mural of the Santa Cruz coastline, with a wharf, a lighthouse, and the bay, tagged in red with 'Murder capital of the world'.">
         <figcaption>Santa Cruz played “Santa Carla” in The Lost Boys (1987).</figcaption>
       </figure>
       <div>

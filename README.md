@@ -12,10 +12,21 @@ python3 -m http.server 4173
 
 Open http://localhost:4173
 
+## Production and design baseline
+
+The canonical site is https://moonzooomsc.com/. Vercel serves the static files directly; no app server, database, or build step is required. `vercel.json` defines the production headers and the legacy Shop redirect. Python's preview server does not apply those headers.
+
+The approved design is at `9c2fa97053b3708b361e436a550fed61f04f3e0a`. Preserve the layout, copy, and artwork when making infrastructure or performance changes. See `.cursor/rules/design.mdc` and `.cursor/rules/copy.mdc`.
+
+The public pages are listed in `sitemap.xml`. Keep their canonical and Open Graph URLs aligned. Night and 404 are intentionally not indexed or listed.
+
+The rendered photos use WebP; the original JPEGs are retained for source artwork, social previews, or existing links. If the homepage seal is ever replaced, update its WebP sizes, `favicon.ico`, and `apple-touch-icon.png` together.
+
 ## Pages
 
 - `index.html` — home, seal as the hero frame
 - `shop.html` — clothing, jewelry, collectibles, and the online shops (`/racks.html` redirects here)
+- `inside.html` — photo gallery
 - `story.html` — our story
 - `visit.html` — hours, address, phone
 - `night.html` — hidden page, linked from the star in the seal
