@@ -602,6 +602,7 @@ body > svg {
   border: 3px solid var(--yellow);
   box-shadow: 14px 14px 0 var(--red);
   transform: rotate(-2.5deg);
+  animation: award-lean 8s ease-in-out infinite;
 }
 
 .best-copy h2 {
@@ -648,6 +649,17 @@ body > svg {
   color: var(--night);
   box-shadow: 10px 10px 0 var(--red);
   transform: rotate(1.4deg);
+  animation: award-card 8s ease-in-out infinite;
+}
+
+@keyframes award-lean {
+  0%, 100% { transform: rotate(-2.5deg) translateY(0); }
+  50% { transform: rotate(-1.3deg) translateY(-7px); }
+}
+
+@keyframes award-card {
+  0%, 100% { transform: rotate(1.4deg); }
+  50% { transform: rotate(2.2deg); }
 }
 
 .best-vote .kicker {
@@ -804,27 +816,26 @@ body > svg {
   color: var(--night);
   text-decoration: none;
   border: 3px solid var(--night);
+  background: var(--night);
   box-shadow: none;
-  transform: none;
+  transform: rotate(var(--tilt));
   transition: transform 0.14s ease;
 }
 
-.links li:nth-child(2) a,
-.links li:nth-child(3) a {
-  --tilt: 0deg;
-}
+.links li:nth-child(2) a { --tilt: 1deg; }
+.links li:nth-child(3) a { --tilt: -0.6deg; }
 
-.link-ig { background: var(--pink); }
-.link-depop { background: var(--lime); }
-.link-ebay { background: var(--yellow); }
+.link-ig .link-face { background: var(--pink); }
+.link-depop .link-face { background: var(--lime); }
+.link-ebay .link-face { background: var(--yellow); }
 
 .links a:hover,
 .links a:focus-visible {
-  transform: translate(-2px, -2px);
+  transform: rotate(0) translate(-3px, -3px);
 }
 
 .links a:active {
-  transform: translate(2px, 2px);
+  transform: rotate(0) translate(2px, 2px);
 }
 
 .mark {
@@ -1469,6 +1480,28 @@ body > svg {
   padding: 0.9rem 0 0;
 }
 
+.avenue-map {
+  grid-column: 1 / -1;
+}
+
+.avenue-frame {
+  height: clamp(17rem, 46vw, 28rem);
+  border: 3px solid var(--yellow);
+  box-shadow: 12px 12px 0 var(--red);
+  background: #111;
+}
+
+.avenue-frame iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.avenue-map .more {
+  color: var(--ink);
+}
+
 .night {
   background: var(--cyan);
   color: var(--night);
@@ -1618,6 +1651,7 @@ html.has-cursor button {
   .best-vote {
     grid-column: 1 / -1;
     transform: none;
+    animation: none;
   }
 
   .district-actions {
@@ -1643,7 +1677,6 @@ html.has-cursor button {
 
   .links a {
     min-height: 0;
-    transform: none;
   }
 
   .link-act {
@@ -1789,6 +1822,7 @@ html.has-cursor button {
   .links .arrow {
     transform: none;
     transition: none;
+    animation: none;
   }
 
   .orb {
