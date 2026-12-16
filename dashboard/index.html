@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard — Moon Zooom</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#050505">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="stylesheet" href="/dashboard/app.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to widgets</a>
+<header class="top">
+  <div class="brand">
+    <a class="word" href="/">Moon Zooom</a>
+    <h1>Dashboard</h1>
+  </div>
+  <div class="top-actions">
+    <p id="asof" class="asof">Loading the desk…</p>
+    <button class="btn" id="refresh" type="button">Refresh</button>
+    <button class="btn" id="logout" type="button">Log out</button>
+  </div>
+</header>
+<div id="banner" class="banner" hidden></div>
+<main id="content">
+  <div id="hero"></div>
+  <div id="kpis" class="kpis" hidden></div>
+  <div class="split">
+    <div id="platforms"></div>
+    <div id="sold"></div>
+  </div>
+  <div id="visitors"></div>
+  <div id="social"></div>
+  <div class="split">
+    <div id="top"></div>
+    <div id="recent"></div>
+  </div>
+  <div class="split">
+    <div id="traffic"></div>
+    <div id="pages"></div>
+  </div>
+  <div id="attention"></div>
+  <div id="sources"></div>
+</main>
+<p id="trouble" class="trouble" hidden></p>
+<script src="/dashboard/app.js" defer></script>
+</body>
+</html>

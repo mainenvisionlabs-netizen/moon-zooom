@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard — Moon Zooom</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#050505">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="stylesheet" href="/dashboard/app.css">
+</head>
+<body class="gate">
+<main class="login-card">
+  <p class="word">Moon Zooom</p>
+  <h1>Dashboard</h1>
+  <p class="lede">Shop desk. It isn’t linked from the public site.</p>
+  <form id="login" method="post" action="/api/auth/login" novalidate>
+    <label for="username">Username</label>
+    <input id="username" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" required>
+    <label for="password">Password</label>
+    <input id="password" name="password" type="password" autocomplete="current-password" required>
+    <p id="error" class="error" role="alert"></p>
+    <button class="btn primary" type="submit">Sign in</button>
+  </form>
+  <noscript><p class="lede">Sign-in on this page uses the script next to the form.</p></noscript>
+</main>
+<script src="/dashboard/login.js" defer></script>
+</body>
+</html>
